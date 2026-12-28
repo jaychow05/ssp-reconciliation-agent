@@ -1,0 +1,20 @@
+
+[
+  {
+    "evidence_id": "IVT-001",
+    "partner": "dsp alpha",
+    "evidence_type": "ivt_report",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-16",
+    "ad_formats": ["Video"],
+    "reported_impressions": 800000,
+    "claimed_invalid_impressions": 500000,
+    "claimed_valid_impressions": 300000,
+    "claimed_deduction_usd": "5000.00",
+    "reported_by": "DSP Alpha",
+    "measurement_vendor": "Not provided",
+    "counting_methodology": "Not provided",
+    "independently_verified": false,
+    "is_synthetic": true
+  }
+]

@@ -1,0 +1,5 @@
+Day,Demand Source,Inventory,Served Impressions,Revenue USD
+2026-11-01,Beta Demand,Display,4000000,40000.00
+2026-11-02,Beta Demand,Video,3000000,30000.00
+2026-11-01,Gamma Demand,Display,2000000,20000.00
+2026-11-02,Gamma Demand,Video,2000000,20000.00

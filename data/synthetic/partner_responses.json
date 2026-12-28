@@ -1,0 +1,29 @@
+
+[
+  {
+    "evidence_id": "EMAIL-001",
+    "partner": "dsp alpha",
+    "evidence_type": "partner_response",
+    "received_date": "2026-12-02",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-16",
+    "ad_formats": ["Video"],
+    "message": "Our team identified invalid video impressions during November 12-16. We have applied a deduction of USD 5000. Please refer to the supplied IVT summary.",
+    "claimed_adjustment_usd": "5000.00",
+    "adjustment_type": "Deduction",
+    "is_synthetic": true
+  },
+  {
+    "evidence_id": "EMAIL-002",
+    "partner": "dsp alpha",
+    "evidence_type": "partner_response",
+    "received_date": "2026-12-03",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-22",
+    "ad_formats": ["Display", "Native", "Video"],
+    "message": "Our reporting pipeline experienced a processing issue on November 21 and 22. We expect to restore USD 2000 in the revised November report. The revised report has not yet been issued.",
+    "claimed_adjustment_usd": "2000.00",
+    "adjustment_type": "Revenue correction",
+    "is_synthetic": true
+  }
+]

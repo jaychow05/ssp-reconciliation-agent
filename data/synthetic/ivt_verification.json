@@ -1,0 +1,40 @@
+
+{
+    "evidence_id": "IVT-VERIFY-001",
+    "case_id": "REC-001",
+    "partner": "dsp alpha",
+    "currency": "USD",
+    "original_claim_ref": "IVT-001",
+    "contract_ref": "CONTRACT-001",
+    "measurement_vendor": "Synthetic Independent Measurement Service",
+    "counting_methodology": "Simulated independent impression-level verification aggregated by date and ad format",
+    "independently_verified": true,
+    "is_synthetic": true,
+    "records": [
+        {
+            "date": "2026-11-12",
+            "ad_format": "Video",
+            "invalid_impressions": 90000
+        },
+        {
+            "date": "2026-11-13",
+            "ad_format": "Video",
+            "invalid_impressions": 110000
+        },
+        {
+            "date": "2026-11-14",
+            "ad_format": "Video",
+            "invalid_impressions": 120000
+        },
+        {
+            "date": "2026-11-15",
+            "ad_format": "Video",
+            "invalid_impressions": 95000
+        },
+        {
+            "date": "2026-11-16",
+            "ad_format": "Video",
+            "invalid_impressions": 85000
+        }
+    ]
+}

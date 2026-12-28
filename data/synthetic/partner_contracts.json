@@ -1,0 +1,20 @@
+
+[
+  {
+    "evidence_id": "CONTRACT-001",
+    "partner": "dsp alpha",
+    "evidence_type": "contract",
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "currency": "USD",
+    "discrepancy_tolerance_pct": 5,
+    "billing_basis": "Mutually agreed revenue",
+    "ivt_deduction_allowed": true,
+    "ivt_evidence_required": true,
+    "ivt_liability": "Case-specific",
+    "counting_methodology": "Not specified",
+    "invoice_type": "SSP issued",
+    "finance_approval_required": true,
+    "is_synthetic": true
+  }
+]

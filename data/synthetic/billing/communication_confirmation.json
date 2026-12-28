@@ -1,0 +1,8 @@
+{
+    "delivery_reference": "SYNTHETIC-COMMUNICATION-001",
+    "is_synthetic": true,
+    "notice_sha256": "d879f75fc5544cc5e6d746756b6df450d455054e2e991f10cadb4ee272096906",
+    "partner": "dsp alpha",
+    "period_id": "DSP-ALPHA-2026-11",
+    "status": "SIMULATED_SENT"
+}

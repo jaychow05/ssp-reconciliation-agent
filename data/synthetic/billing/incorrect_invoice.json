@@ -1,0 +1,12 @@
+{
+    "currency": "USD",
+    "invoice_reference": "SYN-INV-001",
+    "invoice_type": "SSP_ISSUED",
+    "is_synthetic": true,
+    "issuer": "SSP",
+    "month": "2026-11",
+    "net_media_revenue_usd": "46000.00",
+    "partner": "dsp alpha",
+    "period_id": "DSP-ALPHA-2026-11",
+    "recipient": "dsp alpha"
+}

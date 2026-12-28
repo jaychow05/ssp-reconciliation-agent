@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "partners": [
+    {
+      "partner_id": "DSP-ALPHA",
+      "canonical_partner": "dsp alpha",
+      "enabled": true,
+      "currency": "USD",
+      "sources": {
+        "SSP": {
+          "aliases": [
+            "DSP Alpha"
+          ],
+          "column_map": {
+            "Date": "date",
+            "Partner": "partner",
+            "Ad Format": "ad_format",
+            "Impressions": "impressions",
+            "Gross Revenue (USD)": "revenue_usd"
+          },
+          "date_format": "%Y-%m-%d",
+          "format_aliases": {},
+          "delivery_channel": "INTERNAL_EXPORT",
+          "file_scope": "PARTNER"
+        },
+        "DSP": {
+          "aliases": [
+            "DSP Alpha"
+          ],
+          "column_map": {
+            "report_date": "date",
+            "buyer_name": "partner",
+            "media_type": "ad_format",
+            "billable_imps": "impressions",
+            "spend_usd": "revenue_usd"
+          },
+          "date_format": "%Y-%m-%d",
+          "format_aliases": {},
+          "delivery_channel": "EMAIL",
+          "file_scope": "PARTNER"
+        }
+      },
+      "financial_rules": {
+        "contract_ref": "CONTRACT-001",
+        "tolerance_pct": "5",
+        "billing_basis": "MUTUALLY_AGREED",
+        "invoice_type": "SSP_ISSUED",
+        "ivt_liability": "CASE_SPECIFIC",
+        "finance_approval_required": true
+      },
+      "reports": {
+        "2026-11": {
+          "SSP": "data/raw/SSP_sample_Nov2026.csv",
+          "DSP": "data/raw/DSP_sample_Nov2026.csv"
+        }
+      }
+    },
+    {
+      "partner_id": "DSP-BETA",
+      "canonical_partner": "dsp beta",
+      "enabled": true,
+      "currency": "USD",
+      "sources": {
+        "SSP": {
+          "aliases": [
+            "Beta Demand"
+          ],
+          "column_map": {
+            "Day": "date",
+            "Demand Source": "partner",
+            "Inventory": "ad_format",
+            "Served Impressions": "impressions",
+            "Revenue USD": "revenue_usd"
+          },
+          "date_format": "%Y-%m-%d",
+          "format_aliases": {},
+          "delivery_channel": "INTERNAL_EXPORT",
+          "file_scope": "PORTFOLIO"
+        },
+        "DSP": {
+          "aliases": [
+            "Beta Exchange"
+          ],
+          "column_map": {
+            "Date (US)": "date",
+            "Buyer": "partner",
+            "Media": "ad_format",
+            "Billable": "impressions",
+            "Spend USD": "revenue_usd"
+          },
+          "date_format": "%m/%d/%Y",
+          "format_aliases": {
+            "instream": "video"
+          },
+          "delivery_channel": "DASHBOARD",
+          "file_scope": "PARTNER"
+        }
+      },
+      "financial_rules": {
+        "contract_ref": "SYN-CONTRACT-BETA",
+        "tolerance_pct": "5",
+        "billing_basis": "CONTRACT_SPECIFIC",
+        "invoice_type": "SELF_BILLING",
+        "ivt_liability": "CASE_SPECIFIC",
+        "finance_approval_required": true
+      },
+      "reports": {
+        "2026-11": {
+          "SSP": "data/synthetic/stage9/SSP_portfolio_2026-11.csv",
+          "DSP": "data/synthetic/stage9/DSP_beta_2026-11.csv"
+        }
+      }
+    },
+    {
+      "partner_id": "DSP-GAMMA",
+      "canonical_partner": "dsp gamma",
+      "enabled": true,
+      "currency": "USD",
+      "sources": {
+        "SSP": {
+          "aliases": [
+            "Gamma Demand"
+          ],
+          "column_map": {
+            "Day": "date",
+            "Demand Source": "partner",
+            "Inventory": "ad_format",
+            "Served Impressions": "impressions",
+            "Revenue USD": "revenue_usd"
+          },
+          "date_format": "%Y-%m-%d",
+          "format_aliases": {},
+          "delivery_channel": "INTERNAL_EXPORT",
+          "file_scope": "PORTFOLIO"
+        },
+        "DSP": {
+          "aliases": [
+            "Gamma DSP"
+          ],
+          "column_map": {
+            "Day": "date",
+            "DSP": "partner",
+            "Type": "ad_format",
+            "Imps": "impressions",
+            "Revenue": "revenue_usd"
+          },
+          "date_format": "%Y-%m-%d",
+          "format_aliases": {},
+          "delivery_channel": "DASHBOARD",
+          "file_scope": "PARTNER"
+        }
+      },
+      "financial_rules": {
+        "contract_ref": "SYN-CONTRACT-GAMMA",
+        "tolerance_pct": "5",
+        "billing_basis": "CONTRACT_SPECIFIC",
+        "invoice_type": "CONTRACT_SPECIFIC",
+        "ivt_liability": "CASE_SPECIFIC",
+        "finance_approval_required": true
+      },
+      "reports": {
+        "2026-11": {
+          "SSP": "data/synthetic/stage9/SSP_portfolio_2026-11.csv",
+          "DSP": "data/synthetic/stage9/DSP_gamma_2026-11.csv"
+        }
+      }
+    }
+  ]
+}
