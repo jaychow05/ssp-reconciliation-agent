@@ -14,3 +14,28 @@ main{padding:32px clamp(18px,3vw,46px);max-width:1800px;width:100%;margin:auto;a
 
 /* Quick reconciliation: two-file intake and optional explicit header mappings. */
 .quick-form{gap:16px}.quick-form details{width:100%;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.quick-form summary{font-weight:650;color:#175c85;cursor:pointer;padding:4px 0}.quick-form fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;border:1px solid var(--line);border-radius:8px;padding:12px;margin:12px 0;min-width:0}.quick-form legend{font-size:13px;font-weight:650}.quick-form fieldset input{width:100%;min-width:0}.quick-form>.confirm{width:100%}.quick-form>button{margin-top:2px}
+
+/* Reconcile collapsible sidebar: native details/summary, no JavaScript. */
+aside{overflow-y:auto}
+nav .nav{display:block;overflow-wrap:anywhere}
+.nav-other{min-width:0}
+.nav-other>.nav-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none}
+.nav-toggle::-webkit-details-marker{display:none}
+.nav-toggle::marker{content:""}
+.nav-toggle:hover,.nav-other-links>.nav:hover{background:#203d4e;color:#fff;text-decoration:none}
+.nav-other.has-current>.nav-toggle{color:#fff}
+.nav-toggle:focus-visible{outline:3px solid #69c2ff;outline-offset:2px}
+.nav-chevron{flex:0 0 8px;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:4px;margin-bottom:3px}
+.nav-other[open]>.nav-toggle>.nav-chevron{transform:rotate(225deg);margin-bottom:-3px}
+.nav-other-links{display:grid;gap:4px;margin:5px 0 3px 12px;padding-left:8px;border-left:1px solid #375568}
+.nav-other-links>.nav{font-size:13px;padding:9px 10px}
+.nav-other-links>.nav.active{padding-left:7px}
+.nav-other-links>.nav.active:hover{background:#28485c}
+@media(max-width:800px){
+  aside{overflow:visible}
+  nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .nav-other{grid-column:1/-1}
+  .nav-other-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav-other-links>.nav.active{padding-left:10px}
+}
+@media(max-width:420px){.nav-other-links{grid-template-columns:1fr}}

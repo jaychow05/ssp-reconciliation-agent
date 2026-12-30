@@ -105,7 +105,9 @@ def option(value, selected, label=None):
 
 
 def layout(month, view, content, ingestion=False, investigations=False, finance=False):
-    nav_items = []
+    # Reconcile collapsible sidebar: preserve the original feature gates.
+    primary_keys = ("overview", "quick")
+    nav_items = {}
     for k, v in VIEWS.items():
         if k in {"registry","ingestion","quick"} and not ingestion:
             continue
@@ -115,8 +117,18 @@ def layout(month, view, content, ingestion=False, investigations=False, finance=
             continue
         active = " active" if view == k else ""
         current = ' aria-current="page"' if view == k else ""
-        nav_items.append(f'<a class="nav{active}" href="{link(month,k)}"{current}>{h(v)}</a>')
-    nav = "".join(nav_items)
+        nav_items[k] = f'<a class="nav{active}" href="{link(month,k)}"{current}>{h(v)}</a>'
+    nav = "".join(nav_items[k] for k in primary_keys if k in nav_items)
+    other_keys = [k for k in nav_items if k not in primary_keys]
+    if other_keys:
+        opened = " open" if view in other_keys else ""
+        selected = " has-current" if view in other_keys else ""
+        other_links = "".join(nav_items[k] for k in other_keys)
+        nav += (
+            f'<details class="nav-other{selected}"{opened}>'
+            '<summary class="nav nav-toggle">Other<span class="nav-chevron" aria-hidden="true"></span></summary>'
+            f'<div class="nav-other-links">{other_links}</div></details>'
+        )
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>SSP Reconciliation | {h(VIEWS.get(view, "Dashboard"))}</title>
 <link rel="stylesheet" href="/dashboard.css"></head><body>
